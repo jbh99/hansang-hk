@@ -5,7 +5,7 @@
 
 ## 다운로드
 
-**[APK 내려받기 (hansang-hk-1.1.0.apk, 27.5MB)](https://github.com/jbh99/hansang-hk/releases/latest/download/hansang-hk-1.1.0.apk)**
+**[APK 내려받기 (hansang-hk-1.1.0.apk, 27.3MB)](https://github.com/jbh99/hansang-hk/releases/latest/download/hansang-hk-1.1.0.apk)**
 
 - Android 7.0 이상. 모든 릴리스는 [Releases](https://github.com/jbh99/hansang-hk/releases)에 있습니다.
 - 설치: 휴대폰에서 받은 파일을 열고, "출처를 알 수 없는 앱 설치"를 허용하면 설치됩니다.
@@ -89,7 +89,7 @@
 
 **Hansang HK** is an Android guide to 2,049 restaurants in Hong Kong (177 Korean, 351 Japanese, 1,521 Chinese), in Korean, English, Traditional Chinese and Japanese.
 
-- **Download:** [hansang-hk-1.1.0.apk](https://github.com/jbh99/hansang-hk/releases/latest/download/hansang-hk-1.1.0.apk) (27.5 MB, Android 7.0+, debug-signed test build). Allow "install unknown apps" when you open it.
+- **Download:** [hansang-hk-1.1.0.apk](https://github.com/jbh99/hansang-hk/releases/latest/download/hansang-hk-1.1.0.apk) (27.3 MB, Android 7.0+, debug-signed test build). Allow "install unknown apps" when you open it.
 - Search by name, street or neighbourhood; filter by cuisine, area, open now or real photos; map with category pins on the Lands Department base map; OpenRice-style Good/OK/Bad reviews stored on the phone; saved list.
 - New in 1.1.0: Hong Kong government restaurant licence details (incl. sushi/sashimi approval and a "may have closed" notice), nearest MTR exit ("Tsim Sha Tsui Station Exit R, 20 m") and exit numbers on the map, Korean/Japanese place and station names drawn on the map, floor and shop numbers in 432 addresses, real photos for 77 restaurants, Facebook/Instagram links.
 - Restaurant data © OpenStreetMap contributors (ODbL) and the Hong Kong FEHD licence register. Photos from Wikimedia Commons (CC0, public domain, CC BY, CC BY-SA), each credited in the app. Where a restaurant has no photo of its own, a labelled example photo of the same kind of food is shown.
